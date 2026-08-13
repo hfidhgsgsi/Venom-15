@@ -79,62 +79,62 @@
   --elevate-1: rgba(0, 0, 0, 0.03);
   --elevate-2: rgba(0, 0, 0, 0.08);
 
-  --background: 161 42% 9%;
-  --foreground: 48 36% 95%;
-  --border: 158 22% 23%;
-  --card: 161 35% 13%;
-  --card-foreground: 48 36% 95%;
-  --card-border: 158 27% 27%;
-  --sidebar: 161 42% 10%;
-  --sidebar-foreground: 48 36% 95%;
-  --sidebar-border: 158 22% 23%;
-  --sidebar-primary: 53 93% 58%;
-  --sidebar-primary-foreground: 161 42% 9%;
-  --sidebar-accent: 159 43% 20%;
-  --sidebar-accent-foreground: 48 36% 95%;
-  --sidebar-ring: 53 93% 58%;
-  --popover: 161 35% 13%;
-  --popover-foreground: 48 36% 95%;
-  --popover-border: 158 27% 27%;
-  --primary: 53 93% 58%;
-  --primary-foreground: 161 42% 9%;
-  --secondary: 159 43% 20%;
-  --secondary-foreground: 48 36% 95%;
-  --muted: 159 22% 18%;
-  --muted-foreground: 154 16% 66%;
-  --accent: 152 61% 43%;
-  --accent-foreground: 161 42% 9%;
+  --background: 156 70% 5%;
+  --foreground: 60 35% 96%;
+  --border: 136 58% 22%;
+  --card: 156 48% 10%;
+  --card-foreground: 60 35% 96%;
+  --card-border: 136 58% 25%;
+  --sidebar: 156 68% 6%;
+  --sidebar-foreground: 60 35% 96%;
+  --sidebar-border: 136 58% 22%;
+  --sidebar-primary: 59 95% 50%;
+  --sidebar-primary-foreground: 156 70% 5%;
+  --sidebar-accent: 128 73% 48%;
+  --sidebar-accent-foreground: 60 35% 96%;
+  --sidebar-ring: 59 95% 50%;
+  --popover: 156 48% 10%;
+  --popover-foreground: 60 35% 96%;
+  --popover-border: 136 58% 25%;
+  --primary: 59 95% 50%;
+  --primary-foreground: 156 70% 5%;
+  --secondary: 136 58% 16%;
+  --secondary-foreground: 60 35% 96%;
+  --muted: 136 45% 13%;
+  --muted-foreground: 132 24% 67%;
+  --accent: 128 73% 48%;
+  --accent-foreground: 156 70% 5%;
   --destructive: 5 82% 63%;
-  --destructive-foreground: 48 36% 95%;
-  --input: 158 27% 27%;
-  --ring: 53 93% 58%;
-  --chart-1: 53 93% 58%;
-  --chart-2: 152 61% 43%;
+  --destructive-foreground: 60 35% 96%;
+  --input: 136 58% 25%;
+  --ring: 59 95% 50%;
+  --chart-1: 59 95% 50%;
+  --chart-2: 128 73% 48%;
   --chart-3: 5 82% 63%;
-  --chart-4: 198 68% 60%;
-  --chart-5: 283 52% 70%;
+  --chart-4: 128 65% 42%;
+  --chart-5: 76 82% 60%;
   --app-font-sans: 'DM Sans', 'Noto Sans Ethiopic', sans-serif;
   --app-font-serif: 'Noto Sans Ethiopic', sans-serif;
   --app-font-mono: 'Space Mono', monospace;
   --radius: 0.5rem; /* 8px */
-  --shadow-2xs: 0px 2px 0px 0px hsl(161 42% 4% / 0.12);
-  --shadow-xs: 0px 2px 0px 0px hsl(161 42% 4% / 0.12);
+  --shadow-2xs: 0px 2px 0px 0px hsl(156 70% 3% / 0.12);
+  --shadow-xs: 0px 2px 0px 0px hsl(156 70% 3% / 0.12);
   --shadow-sm:
-    0px 2px 0px 0px hsl(161 42% 4% / 0.12),
-    0px 1px 2px -1px hsl(161 42% 4% / 0.18);
+    0px 2px 0px 0px hsl(156 70% 3% / 0.12),
+    0px 1px 2px -1px hsl(156 70% 3% / 0.18);
   --shadow:
-    0px 2px 0px 0px hsl(161 42% 4% / 0.12),
-    0px 1px 2px -1px hsl(161 42% 4% / 0.18);
+    0px 2px 0px 0px hsl(156 70% 3% / 0.12),
+    0px 1px 2px -1px hsl(156 70% 3% / 0.18);
   --shadow-md:
-    0px 2px 0px 0px hsl(161 42% 4% / 0.12),
-    0px 2px 4px -1px hsl(161 42% 4% / 0.18);
+    0px 2px 0px 0px hsl(156 70% 3% / 0.12),
+    0px 2px 4px -1px hsl(156 70% 3% / 0.18);
   --shadow-lg:
-    0px 2px 0px 0px hsl(161 42% 4% / 0.12),
-    0px 4px 6px -1px hsl(161 42% 4% / 0.18);
+    0px 2px 0px 0px hsl(156 70% 3% / 0.12),
+    0px 4px 6px -1px hsl(156 70% 3% / 0.18);
   --shadow-xl:
     0px 2px 0px 0px hsl(202.8169 89.1213% 53.1373% / 0),
     0px 8px 10px -1px hsl(202.8169 89.1213% 53.1373% / 0);
-  --shadow-2xl: 0px 2px 0px 0px hsl(161 42% 4% / 0.12);
+  --shadow-2xl: 0px 2px 0px 0px hsl(156 70% 3% / 0.12);
   --tracking-normal: 0em;
   --spacing: 0.25rem;
 
@@ -200,40 +200,40 @@
   --elevate-1: rgba(255, 255, 255, 0.04);
   --elevate-2: rgba(255, 255, 255, 0.09);
 
-  --background: 161 42% 9%;
-  --foreground: 48 36% 95%;
-  --border: 158 22% 23%;
-  --card: 161 35% 13%;
-  --card-foreground: 48 36% 95%;
-  --card-border: 158 27% 27%;
-  --sidebar: 161 42% 10%;
-  --sidebar-foreground: 48 36% 95%;
-  --sidebar-border: 158 22% 23%;
-  --sidebar-primary: 53 93% 58%;
-  --sidebar-primary-foreground: 161 42% 9%;
-  --sidebar-accent: 159 43% 20%;
-  --sidebar-accent-foreground: 48 36% 95%;
-  --sidebar-ring: 53 93% 58%;
-  --popover: 161 35% 13%;
-  --popover-foreground: 48 36% 95%;
-  --popover-border: 158 27% 27%;
-  --primary: 53 93% 58%;
-  --primary-foreground: 161 42% 9%;
-  --secondary: 159 43% 20%;
-  --secondary-foreground: 48 36% 95%;
-  --muted: 159 22% 18%;
-  --muted-foreground: 154 16% 66%;
-  --accent: 152 61% 43%;
-  --accent-foreground: 161 42% 9%;
+  --background: 156 70% 5%;
+  --foreground: 60 35% 96%;
+  --border: 136 58% 22%;
+  --card: 156 48% 10%;
+  --card-foreground: 60 35% 96%;
+  --card-border: 136 58% 25%;
+  --sidebar: 156 68% 6%;
+  --sidebar-foreground: 60 35% 96%;
+  --sidebar-border: 136 58% 22%;
+  --sidebar-primary: 59 95% 50%;
+  --sidebar-primary-foreground: 156 70% 5%;
+  --sidebar-accent: 128 73% 48%;
+  --sidebar-accent-foreground: 60 35% 96%;
+  --sidebar-ring: 59 95% 50%;
+  --popover: 156 48% 10%;
+  --popover-foreground: 60 35% 96%;
+  --popover-border: 136 58% 25%;
+  --primary: 59 95% 50%;
+  --primary-foreground: 156 70% 5%;
+  --secondary: 136 58% 16%;
+  --secondary-foreground: 60 35% 96%;
+  --muted: 136 45% 13%;
+  --muted-foreground: 132 24% 67%;
+  --accent: 128 73% 48%;
+  --accent-foreground: 156 70% 5%;
   --destructive: 5 82% 63%;
-  --destructive-foreground: 48 36% 95%;
-  --input: 158 27% 27%;
-  --ring: 53 93% 58%;
-  --chart-1: 53 93% 58%;
-  --chart-2: 152 61% 43%;
+  --destructive-foreground: 60 35% 96%;
+  --input: 136 58% 25%;
+  --ring: 59 95% 50%;
+  --chart-1: 59 95% 50%;
+  --chart-2: 128 73% 48%;
   --chart-3: 5 82% 63%;
-  --chart-4: 198 68% 60%;
-  --chart-5: 283 52% 70%;
+  --chart-4: 128 65% 42%;
+  --chart-5: 76 82% 60%;
 
   --shadow-2xs: 0px 2px 0px 0px hsl(202.8169 89.1213% 53.1373% / 0);
   --shadow-xs: 0px 2px 0px 0px hsl(202.8169 89.1213% 53.1373% / 0);
@@ -334,12 +334,12 @@ button:focus-visible, a:focus-visible {
     position: relative;
     overflow: visible;
     background:
-      linear-gradient(135deg, hsl(48 36% 95% / .08), transparent 26%),
-      linear-gradient(180deg, hsl(161 42% 16% / .86), hsl(161 42% 8% / .72));
-    border-color: hsl(158 27% 34% / 0.55);
+      linear-gradient(135deg, hsl(60 35% 96% / .08), transparent 26%),
+      linear-gradient(180deg, hsl(156 68% 8% / .86), hsl(156 70% 4% / .72));
+    border-color: hsl(136 58% 30% / 0.55);
     box-shadow:
-      0 10px 30px hsl(161 42% 3% / 0.2),
-      inset 0 1px 0 hsl(48 36% 95% / 0.06);
+      0 10px 30px hsl(156 70% 2% / 0.2),
+      inset 0 1px 0 hsl(60 35% 96% / 0.06);
     -webkit-backdrop-filter: blur(18px) saturate(135%);
     backdrop-filter: blur(18px) saturate(150%);
   }
@@ -350,7 +350,7 @@ button:focus-visible, a:focus-visible {
     pointer-events: none;
     inset: 0;
     width: 34%;
-    background: linear-gradient(90deg, transparent, hsl(48 36% 95% / .12), transparent);
+    background: linear-gradient(90deg, transparent, hsl(60 35% 96% / .12), transparent);
     transform: translateX(-120%) skewX(-18deg);
     animation: surface-shimmer 8s ease-in-out infinite;
   }
@@ -365,9 +365,9 @@ button:focus-visible, a:focus-visible {
     transform: translateZ(0);
     transform-style: preserve-3d;
     box-shadow:
-      0 18px 34px hsl(161 42% 3% / 0.24),
-      inset 0 1px 0 hsl(48 36% 95% / 0.07),
-      inset 0 -1px 0 hsl(161 42% 3% / 0.3);
+      0 18px 34px hsl(156 70% 2% / 0.24),
+      inset 0 1px 0 hsl(60 35% 96% / 0.07),
+      inset 0 -1px 0 hsl(156 70% 2% / 0.3);
   }
 
   .depth-surface::before {
@@ -379,9 +379,9 @@ button:focus-visible, a:focus-visible {
     border-radius: inherit;
     background: linear-gradient(
       135deg,
-      hsl(48 36% 95% / 0.08),
+      hsl(60 35% 96% / 0.08),
       transparent 32%,
-      hsl(152 61% 43% / 0.05)
+      hsl(128 73% 48% / 0.05)
     );
   }
 
@@ -392,9 +392,9 @@ button:focus-visible, a:focus-visible {
     transform-style: preserve-3d;
     transition: transform 220ms cubic-bezier(.22, 1, .36, 1), box-shadow 220ms ease, border-color 220ms ease;
     box-shadow:
-      0 8px 0 hsl(161 42% 4% / 0.3),
-      0 16px 24px hsl(161 42% 3% / 0.18),
-      inset 0 1px 0 hsl(48 36% 95% / 0.06);
+      0 8px 0 hsl(156 70% 3% / 0.3),
+      0 16px 24px hsl(156 70% 2% / 0.18),
+      inset 0 1px 0 hsl(60 35% 96% / 0.06);
   }
 
   .depth-card::after {
@@ -403,7 +403,7 @@ button:focus-visible, a:focus-visible {
     pointer-events: none;
     inset: 0;
     border-radius: inherit;
-    background: linear-gradient(145deg, hsl(48 36% 95% / 0.08), transparent 28%);
+    background: linear-gradient(145deg, hsl(60 35% 96% / 0.08), transparent 28%);
     opacity: .7;
   }
 
@@ -411,8 +411,8 @@ button:focus-visible, a:focus-visible {
     transform: translateY(-3px) rotateX(1.5deg);
     border-color: hsl(var(--primary) / .5);
     box-shadow:
-      0 10px 0 hsl(161 42% 4% / 0.28),
-      0 22px 30px hsl(161 42% 3% / 0.25),
+      0 10px 0 hsl(156 70% 3% / 0.28),
+      0 22px 30px hsl(156 70% 2% / 0.25),
       0 0 24px hsl(var(--primary) / .08);
   }
 
@@ -443,19 +443,19 @@ button:focus-visible, a:focus-visible {
 
   .called-number {
     box-shadow:
-      0 2px 0 hsl(152 61% 30% / .85),
+      0 2px 0 hsl(128 65% 30% / .85),
       0 0 12px hsl(var(--primary) / .3),
-      inset 0 1px 0 hsl(48 36% 95% / .35);
-    text-shadow: 0 1px 4px hsl(161 42% 4% / .35);
+      inset 0 1px 0 hsl(60 35% 96% / .35);
+    text-shadow: 0 1px 4px hsl(156 70% 3% / .35);
   }
 
   .timer-heartbeat {
     isolation: isolate;
     animation: timer-heartbeat 2.15s ease-in-out infinite;
     box-shadow:
-      0 6px 0 hsl(40 80% 33% / .75),
+      0 6px 0 hsl(48 86% 30% / .75),
       0 0 18px hsl(var(--primary) / .2),
-      inset 0 1px 0 hsl(48 36% 95% / .25);
+      inset 0 1px 0 hsl(60 35% 96% / .25);
   }
 
   .timer-heartbeat::before {
@@ -491,7 +491,7 @@ button:focus-visible, a:focus-visible {
     box-shadow:
       0 6px 0 hsl(5 82% 40% / .75),
       0 0 24px hsl(var(--destructive) / .45),
-      inset 0 1px 0 hsl(48 36% 95% / .25);
+      inset 0 1px 0 hsl(60 35% 96% / .25);
   }
 
   .timer-critical::before {
@@ -525,27 +525,27 @@ button:focus-visible, a:focus-visible {
 
   .live-call-panel {
     box-shadow:
-      0 14px 30px hsl(161 42% 3% / .3),
+      0 14px 30px hsl(156 70% 2% / .3),
       0 0 26px hsl(var(--accent) / .1),
-      inset 0 1px 0 hsl(48 36% 95% / .07);
+      inset 0 1px 0 hsl(60 35% 96% / .07);
   }
 
   .live-call-orb {
     box-shadow:
-      0 8px 0 hsl(40 80% 33% / .8),
-      0 12px 24px hsl(161 42% 3% / .35),
+      0 8px 0 hsl(48 86% 30% / .8),
+      0 12px 24px hsl(156 70% 2% / .35),
       0 0 28px hsl(var(--primary) / .25),
-      inset 0 2px 0 hsl(48 36% 95% / .35);
+      inset 0 2px 0 hsl(60 35% 96% / .35);
     transform: translateZ(18px);
   }
 
   .spin-reveal-ball {
     isolation: isolate;
     overflow: hidden;
-    border: 2px solid hsl(48 36% 95% / .28);
+    border: 2px solid hsl(60 35% 96% / .28);
     background:
       radial-gradient(circle at 32% 24%, hsl(48 36% 100% / .62), transparent 13%),
-      radial-gradient(circle at 68% 76%, hsl(40 80% 33% / .42), transparent 46%),
+      radial-gradient(circle at 68% 76%, hsl(48 86% 30% / .42), transparent 46%),
       linear-gradient(145deg, hsl(var(--primary)), hsl(42 92% 49%));
     animation: spin-reveal-ball 1.05s cubic-bezier(.22, 1, .36, 1) both;
   }
@@ -556,10 +556,10 @@ button:focus-visible, a:focus-visible {
     pointer-events: none;
     inset: 9%;
     border-radius: inherit;
-    border: 1px solid hsl(48 36% 95% / .5);
+    border: 1px solid hsl(60 35% 96% / .5);
     box-shadow:
       inset 5px 6px 14px hsl(48 36% 100% / .22),
-      inset -7px -8px 15px hsl(40 80% 33% / .28);
+      inset -7px -8px 15px hsl(48 86% 30% / .28);
     transform: rotate(18deg);
   }
 
@@ -578,7 +578,7 @@ button:focus-visible, a:focus-visible {
 
   .call-ball-value {
     animation: call-value-reveal 1.05s cubic-bezier(.22, 1, .36, 1) both;
-    text-shadow: 0 3px 7px hsl(40 80% 33% / .5);
+    text-shadow: 0 3px 7px hsl(48 86% 30% / .5);
   }
 
   @keyframes spin-reveal-ball {
@@ -601,7 +601,7 @@ button:focus-visible, a:focus-visible {
   }
 
   .winner-overlay {
-    background: hsl(161 42% 3% / .93);
+    background: hsl(156 70% 2% / .93);
     backdrop-filter: blur(8px) saturate(125%);
   }
 
@@ -610,65 +610,260 @@ button:focus-visible, a:focus-visible {
     animation: winner-modal-in .65s cubic-bezier(.22, 1, .36, 1) both;
   }
 
+  .single-winner-overlay {
+    background:
+      radial-gradient(circle at 50% 7%, hsl(var(--primary) / .16), transparent 20rem),
+      hsl(156 70% 2% / .95);
+  }
+
   .single-winner-modal {
-    max-width: 22rem;
-    padding-top: .25rem;
+    max-width: 24rem;
+    padding: .5rem 0 1.25rem;
   }
 
-  .single-winner-trophy {
-    font-size: 3.25rem;
+  .single-winner-emblem {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: .8rem;
+    color: hsl(var(--accent));
   }
 
-  .single-winner-title {
-    margin-top: .65rem;
-    font-size: clamp(2.15rem, 11vw, 3.2rem);
+  .single-winner-emblem svg {
+    width: 3.6rem;
+    height: 3.6rem;
+    color: hsl(var(--primary));
+    filter: drop-shadow(0 0 12px hsl(var(--primary) / .7));
   }
 
-  .single-winner-prize-label {
-    margin-top: .35rem;
-    font-size: .72rem;
+  .single-winner-emblem span {
+    font-size: 2.5rem;
+    font-weight: 900;
+    transform: rotate(-18deg);
   }
 
-  .single-winner-prize {
-    font-size: 1.8rem;
+  .single-winner-emblem span:last-child { transform: scaleX(-1) rotate(-18deg); }
+
+  .single-winner-brand {
+    margin-top: .1rem;
+    color: hsl(var(--foreground));
+    font-family: Georgia, var(--app-font-serif);
+    font-size: clamp(3.8rem, 19vw, 5.8rem);
+    font-weight: 900;
+    letter-spacing: -.08em;
+    line-height: .85;
+    text-shadow: 0 3px 0 hsl(156 70% 3%), 0 0 22px hsl(var(--foreground) / .15);
   }
 
-  .single-winner-prize span {
-    font-size: .78rem;
+  .single-winner-champion {
+    margin-top: .45rem;
+    color: hsl(var(--primary));
+    font-family: Georgia, var(--app-font-serif);
+    font-size: clamp(1.35rem, 7vw, 2.05rem);
+    font-weight: 900;
+    letter-spacing: -.03em;
+    line-height: 1;
+    text-shadow: 0 0 15px hsl(var(--accent) / .6);
   }
 
-  .single-winner-summary {
-    margin: .9rem auto 1rem;
+  .single-winner-label {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: .65rem;
+    margin-top: .25rem;
+    color: hsl(var(--primary));
+    font-family: Georgia, var(--app-font-serif);
+    font-size: clamp(2.3rem, 12vw, 3.45rem);
+    font-weight: 900;
+    letter-spacing: .08em;
+    line-height: 1;
+    text-shadow: 0 0 18px hsl(var(--primary) / .35);
+  }
+
+  .single-winner-label span {
+    width: 2.5rem;
+    height: 1px;
+    background: hsl(var(--accent));
+    box-shadow: 0 0 10px hsl(var(--accent));
+  }
+
+  .single-winner-label span::after {
+    content: '✦';
+    display: block;
+    margin-top: -.65rem;
+    color: hsl(var(--accent));
+    font-size: 1.3rem;
+  }
+
+  .single-winner-pool-caption {
+    margin-top: .9rem;
+    color: hsl(var(--foreground) / .7);
+    font-family: Georgia, var(--app-font-serif);
+    font-size: .75rem;
+    font-weight: 800;
+    letter-spacing: .14em;
+  }
+
+  .single-winner-grand-pool {
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    gap: .45rem;
+    margin: .45rem auto 0;
+    border: 2px solid hsl(var(--accent));
     border-radius: 1.1rem;
-    padding: .7rem .65rem;
-    font-size: .82rem;
+    background: hsl(156 70% 5% / .82);
+    box-shadow: 0 0 20px hsl(var(--accent) / .2), inset 0 0 20px hsl(var(--accent) / .08);
+    padding: .55rem .7rem;
   }
 
-  .single-winner-summary strong {
-    font-size: .9rem;
+  .single-winner-grand-pool span,
+  .single-winner-payout span {
+    color: hsl(var(--primary));
+    font-family: Georgia, var(--app-font-serif);
+    font-size: .86rem;
+    font-weight: 900;
   }
+
+  .single-winner-grand-pool strong {
+    color: hsl(var(--primary));
+    font-family: var(--app-font-mono);
+    font-size: 2.3rem;
+    line-height: .85;
+    text-shadow: 0 0 12px hsl(var(--primary) / .5);
+  }
+
+  .single-winner-grand-pool small {
+    color: hsl(var(--foreground));
+    font-family: Georgia, var(--app-font-serif);
+    font-size: .85rem;
+    font-weight: 900;
+  }
+
+  .single-winner-profile,
+  .single-winner-ticket {
+    margin-top: .65rem;
+    border: 2px solid hsl(var(--accent));
+    border-radius: 1.2rem;
+    background: hsl(156 70% 5% / .84);
+    box-shadow: 0 0 22px hsl(var(--accent) / .16), inset 0 0 22px hsl(var(--accent) / .05);
+  }
+
+  .single-winner-profile {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: .25rem .65rem;
+    padding: .55rem .7rem;
+    text-align: left;
+  }
+
+  .single-winner-avatar {
+    display: grid;
+    grid-row: span 2;
+    width: 2.6rem;
+    height: 2.6rem;
+    place-items: center;
+    border: 2px solid hsl(var(--accent));
+    border-radius: .75rem;
+    color: hsl(var(--primary));
+  }
+
+  .single-winner-avatar svg { width: 1.5rem; height: 1.5rem; }
+
+  .single-winner-player {
+    display: grid;
+    gap: .1rem;
+    min-width: 0;
+  }
+
+  .single-winner-player strong {
+    overflow: hidden;
+    color: hsl(var(--primary));
+    font-family: Georgia, var(--app-font-serif);
+    font-size: 1.05rem;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .single-winner-player span {
+    color: hsl(var(--foreground) / .66);
+    font-family: Georgia, var(--app-font-serif);
+    font-size: .66rem;
+    font-weight: 700;
+    letter-spacing: .05em;
+  }
+
+  .single-winner-payout {
+    display: flex;
+    grid-column: 1 / -1;
+    justify-content: space-between;
+    border-top: 1px solid hsl(var(--accent) / .35);
+    padding-top: .45rem;
+  }
+
+  .single-winner-payout strong {
+    color: hsl(var(--primary));
+    font-family: Georgia, var(--app-font-serif);
+    font-size: 1rem;
+  }
+
+  .single-winner-ticket { padding: .55rem; }
+
+  .single-winner-ticket-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: .5rem;
+    border-bottom: 1px solid hsl(var(--accent) / .45);
+    padding: 0 .05rem .45rem;
+    color: hsl(var(--primary));
+    font-family: Georgia, var(--app-font-serif);
+    font-size: .95rem;
+    font-weight: 900;
+  }
+
+  .single-winner-ticket-head div { display: flex; align-items: center; gap: .35rem; }
+  .single-winner-ticket-head svg { width: 1.25rem; height: 1.25rem; }
+  .single-winner-ticket-head > span { border: 1px solid hsl(var(--accent)); border-radius: 999px; padding: .2rem .5rem; color: hsl(var(--primary)); font-size: .7rem; }
 
   .single-winner-card-frame {
-    max-width: 13rem;
-    border-width: 2px;
-    border-radius: 1rem;
-    padding: .4rem;
+    max-width: none;
+    margin-top: .5rem;
+    border-width: 0;
+    border-radius: .7rem;
+    background: transparent;
+    box-shadow: none;
+    padding: 0;
   }
 
   .single-winner-card-frame .depth-card {
+    border-color: hsl(var(--accent) / .35);
+    background: transparent;
     padding: .45rem;
   }
 
+  .single-winner-count { margin-top: .65rem; color: hsl(var(--foreground) / .65); font-size: .7rem; }
+
   .single-winner-action {
-    margin-top: .9rem !important;
-    padding: .65rem 1.25rem;
+    margin-top: .8rem;
+    border: 0;
+    border-radius: .75rem;
+    background: hsl(var(--primary));
+    box-shadow: 0 4px 0 hsl(48 86% 30%), 0 0 15px hsl(var(--primary) / .3);
+    padding: .6rem 1.3rem;
+    color: hsl(var(--primary-foreground));
     font-size: .78rem;
+    font-weight: 900;
+    transition: transform 180ms ease, box-shadow 180ms ease;
   }
+
+  .single-winner-action:active { transform: translateY(3px); box-shadow: none; }
 
   .winner-trophy {
     font-size: 5rem;
     line-height: 1;
-    filter: drop-shadow(0 10px 14px hsl(40 80% 33% / .45));
+    filter: drop-shadow(0 10px 14px hsl(48 86% 30% / .45));
     animation: trophy-bounce .85s cubic-bezier(.22, 1, .36, 1) both;
   }
 
@@ -689,8 +884,8 @@ button:focus-visible, a:focus-visible {
     padding: 2rem 1.25rem;
     border: 1px solid hsl(var(--destructive) / .45);
     border-radius: 1.5rem;
-    background: hsl(161 35% 15% / .96);
-    box-shadow: 0 18px 42px hsl(161 42% 3% / .4), 0 0 28px hsl(var(--destructive) / .16);
+    background: hsl(156 48% 10% / .96);
+    box-shadow: 0 18px 42px hsl(156 70% 2% / .4), 0 0 28px hsl(var(--destructive) / .16);
   }
 
   .game-over-error-icon {
@@ -735,7 +930,7 @@ button:focus-visible, a:focus-visible {
     font-size: 2.55rem;
     font-weight: 900;
     letter-spacing: -.04em;
-    text-shadow: 0 4px 18px hsl(48 36% 95% / .16);
+    text-shadow: 0 4px 18px hsl(60 35% 96% / .16);
   }
 
   .winner-prize span {
@@ -749,8 +944,8 @@ button:focus-visible, a:focus-visible {
     max-width: 29rem;
     border: 1px solid hsl(var(--accent) / .26);
     border-radius: 2rem;
-    background: linear-gradient(135deg, hsl(161 35% 15% / .92), hsl(161 42% 9% / .82));
-    box-shadow: 0 14px 30px hsl(161 42% 3% / .28), inset 0 1px 0 hsl(48 36% 95% / .06);
+    background: linear-gradient(135deg, hsl(156 48% 10% / .92), hsl(156 70% 5% / .82));
+    box-shadow: 0 14px 30px hsl(156 70% 2% / .28), inset 0 1px 0 hsl(60 35% 96% / .06);
     padding: 1.2rem 1rem;
     color: hsl(var(--foreground));
     font-size: 1.05rem;
@@ -772,8 +967,8 @@ button:focus-visible, a:focus-visible {
     max-width: 19rem;
     border: 3px solid hsl(var(--primary));
     border-radius: 1.4rem;
-    background: hsl(161 42% 6% / .88);
-    box-shadow: 0 0 0 5px hsl(var(--primary) / .08), 0 0 35px hsl(var(--primary) / .24), 0 22px 45px hsl(161 42% 3% / .4);
+    background: hsl(156 70% 4% / .88);
+    box-shadow: 0 0 0 5px hsl(var(--primary) / .08), 0 0 35px hsl(var(--primary) / .24), 0 22px 45px hsl(156 70% 2% / .4);
     padding: .55rem;
   }
 
@@ -792,9 +987,9 @@ button:focus-visible, a:focus-visible {
   .multi-winner-stat {
     border: 1px solid hsl(var(--accent) / .28);
     border-radius: 1.25rem;
-    background: linear-gradient(145deg, hsl(161 35% 15% / .94), hsl(161 42% 9% / .88));
+    background: linear-gradient(145deg, hsl(156 48% 10% / .94), hsl(156 70% 5% / .88));
     padding: .8rem .55rem;
-    box-shadow: inset 0 1px 0 hsl(48 36% 95% / .06), 0 10px 20px hsl(161 42% 3% / .18);
+    box-shadow: inset 0 1px 0 hsl(60 35% 96% / .06), 0 10px 20px hsl(156 70% 2% / .18);
   }
 
   .multi-winner-stat-label,
@@ -839,7 +1034,7 @@ button:focus-visible, a:focus-visible {
     gap: .75rem;
     border: 1px solid hsl(var(--foreground) / .1);
     border-radius: 1rem;
-    background: hsl(161 35% 15% / .92);
+    background: hsl(156 48% 10% / .92);
     padding: .65rem .7rem;
     animation: winner-row-in .5s cubic-bezier(.22, 1, .36, 1) both;
   }
@@ -900,7 +1095,7 @@ button:focus-visible, a:focus-visible {
     margin: 1rem auto 0;
     border: 1px solid hsl(var(--primary) / .45);
     border-radius: 1.5rem;
-    background: radial-gradient(circle at 50% 0%, hsl(var(--primary) / .18), transparent 68%), hsl(161 42% 6% / .86);
+    background: radial-gradient(circle at 50% 0%, hsl(var(--primary) / .18), transparent 68%), hsl(156 70% 4% / .86);
     padding: .75rem .75rem .95rem;
     box-shadow: 0 0 0 4px hsl(var(--primary) / .06), 0 0 30px hsl(var(--primary) / .16);
   }
@@ -975,7 +1170,7 @@ button:focus-visible, a:focus-visible {
   }
 
   .winner-corner-cell {
-    box-shadow: 0 3px 0 hsl(152 61% 30%), 0 0 16px hsl(var(--accent) / .58);
+    box-shadow: 0 3px 0 hsl(128 65% 30%), 0 0 16px hsl(var(--accent) / .58);
   }
 
   .winner-confetti {
@@ -996,9 +1191,9 @@ button:focus-visible, a:focus-visible {
 
   .confetti-piece-0 { left: 4%; background: hsl(var(--accent)); animation-delay: -.4s; transform: rotate(24deg); }
   .confetti-piece-1 { left: 18%; background: hsl(var(--primary)); animation-delay: -2.1s; transform: rotate(72deg); }
-  .confetti-piece-2 { left: 33%; background: hsl(198 68% 60%); animation-delay: -1.4s; transform: rotate(12deg); }
+  .confetti-piece-2 { left: 33%; background: hsl(128 65% 42%); animation-delay: -1.4s; transform: rotate(12deg); }
   .confetti-piece-3 { left: 58%; background: hsl(var(--destructive)); animation-delay: -.9s; transform: rotate(60deg); }
-  .confetti-piece-4 { left: 76%; background: hsl(283 52% 70%); animation-delay: -2.8s; transform: rotate(38deg); }
+  .confetti-piece-4 { left: 76%; background: hsl(76 82% 60%); animation-delay: -2.8s; transform: rotate(38deg); }
   .confetti-piece-5 { left: 92%; background: hsl(var(--accent)); animation-delay: -1.8s; transform: rotate(84deg); }
   .confetti-piece:nth-child(3n) { animation-duration: 4.6s; }
   .confetti-piece:nth-child(4n) { animation-duration: 3.2s; }
@@ -1023,8 +1218,8 @@ button:focus-visible, a:focus-visible {
   }
 
   @keyframes freeze-shatter {
-    0% { filter: saturate(1); transform: scale(.98); box-shadow: 0 3px 0 hsl(5 82% 40%), 0 0 12px hsl(198 68% 60% / .3); }
-    52% { filter: saturate(.55) brightness(1.55); transform: scale(1.05); box-shadow: 0 3px 0 hsl(5 82% 40%), 0 0 32px hsl(198 68% 60% / .9); }
+    0% { filter: saturate(1); transform: scale(.98); box-shadow: 0 3px 0 hsl(5 82% 40%), 0 0 12px hsl(128 65% 42% / .3); }
+    52% { filter: saturate(.55) brightness(1.55); transform: scale(1.05); box-shadow: 0 3px 0 hsl(5 82% 40%), 0 0 32px hsl(128 65% 42% / .9); }
     100% { filter: saturate(1); transform: scale(1); box-shadow: 0 3px 0 hsl(5 82% 40%), 0 0 16px hsl(var(--destructive) / .65); }
   }
 
@@ -1048,7 +1243,7 @@ button:focus-visible, a:focus-visible {
 
   @keyframes final-shatter {
     0% { transform: scale(.8) rotate(-6deg); filter: blur(1px); }
-    45% { transform: scale(1.3) rotate(5deg); filter: blur(0); box-shadow: 0 0 0 7px hsl(198 68% 60% / .25), 0 0 26px hsl(198 68% 60% / .95); }
+    45% { transform: scale(1.3) rotate(5deg); filter: blur(0); box-shadow: 0 0 0 7px hsl(128 65% 42% / .25), 0 0 26px hsl(128 65% 42% / .95); }
     100% { transform: scale(1) rotate(0); filter: blur(0); }
   }
 
@@ -1064,8 +1259,8 @@ button:focus-visible, a:focus-visible {
   }
 
   @keyframes winner-card-glow {
-    0%, 100% { box-shadow: 0 0 0 5px hsl(var(--primary) / .08), 0 0 25px hsl(var(--primary) / .18), 0 22px 45px hsl(161 42% 3% / .4); }
-    50% { box-shadow: 0 0 0 7px hsl(var(--primary) / .13), 0 0 42px hsl(var(--primary) / .38), 0 22px 45px hsl(161 42% 3% / .4); }
+    0%, 100% { box-shadow: 0 0 0 5px hsl(var(--primary) / .08), 0 0 25px hsl(var(--primary) / .18), 0 22px 45px hsl(156 70% 2% / .4); }
+    50% { box-shadow: 0 0 0 7px hsl(var(--primary) / .13), 0 0 42px hsl(var(--primary) / .38), 0 22px 45px hsl(156 70% 2% / .4); }
   }
 
   @keyframes winner-row-in {
