@@ -2,9 +2,11 @@ import { type ReactNode, useEffect, useMemo, useRef, useState } from 'react';
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import {
   ArrowUpRight,
+  AtSign,
   ChevronDown,
   CircleHelp,
   Copy,
+  Crown,
   Gift,
   Gamepad2,
   Grid3X3,
@@ -658,21 +660,32 @@ function WinnerModal({ card, called, pattern, winnerEffect, prize, winnerName, w
     sessionStorage.removeItem('selectedSlots');
     setLocation('/');
   };
+  const formattedPrize = Number(prize).toLocaleString('en-US', { maximumFractionDigits: 2 });
   return (
-    <div className='winner-overlay fixed inset-0 z-50 flex items-center justify-center overflow-y-auto px-4 py-8' role='dialog' aria-modal='true' aria-label='Bingo winner'>
+    <div className='winner-overlay single-winner-overlay fixed inset-0 z-50 flex items-center justify-center overflow-y-auto px-4 py-8' role='dialog' aria-modal='true' aria-label='Single Bingo winner'>
       <div className='winner-confetti' aria-hidden='true'>
         {Array.from({ length: 34 }, (_, index) => <span key={index} className={`confetti-piece confetti-piece-${index % 6}`} />)}
       </div>
-      <div className='winner-modal single-winner-modal relative w-full max-w-[430px] text-center'>
-        <div className='winner-trophy single-winner-trophy' aria-hidden='true'>🏆</div>
-        <p className='winner-title game-over-heading single-winner-title'>GAME OVER</p>
-        <p className='winner-prize-label single-winner-prize-label'>YOUR PRIZE</p>
-        <p className='winner-prize single-winner-prize'>{Number(prize).toLocaleString("en-US", { minimumFractionDigits: 2 })} <span>ብር</span></p>
-        <div className='winner-summary single-winner-summary'>Name: <strong>{winnerName || '—'}</strong> <span>|</span> Card: <strong>#{card.id}</strong>{winnerCount > 1 && <><span>|</span> Winners: <strong>{winnerCount}</strong></>}</div>
-        <div className='winner-card-frame single-winner-card-frame'>
-          <PlayCard id={card.id} grid={card.grid} called={called} winner={pattern} winnerEffect={winnerEffect} finalNumber={Array.from(called).at(-1)} />
-        </div>
-        <button type='button' onClick={continueToSelection} className='single-winner-action mt-6 rounded-xl bg-[hsl(var(--primary))] px-6 py-3 text-sm font-extrabold text-[hsl(var(--primary-foreground))] transition-transform active:scale-95'>ቀጣይ ዙር</button>
+      <div className='winner-modal single-winner-modal relative w-full text-center'>
+        <div className='single-winner-emblem' aria-hidden='true'><span>❧</span><Trophy /><span>❧</span></div>
+        <p className='single-winner-brand'>VENOM</p>
+        <p className='single-winner-champion'>ULTRA CHAMPION</p>
+        <div className='single-winner-label'><span />WINNER<span /></div>
+        <p className='single-winner-pool-caption'>TOTAL DERASH PRIZE POOL</p>
+        <div className='single-winner-grand-pool'><span>GRAND POOL:</span><strong>{formattedPrize}</strong><small>ETB</small></div>
+        <section className='single-winner-profile'>
+          <div className='single-winner-avatar'><AtSign /></div>
+          <div className='single-winner-player'><strong>@{winnerName || 'winner'}</strong><span>PLAYER NODE: {card.id.toString().padStart(6, '0')}</span></div>
+          <div className='single-winner-payout'><span>PAYOUT:</span><strong>{formattedPrize} ETB</strong></div>
+        </section>
+        <section className='single-winner-ticket'>
+          <div className='single-winner-ticket-head'><div><Crown /> CARTELA #{card.id}</div><span>VIP TICKET</span></div>
+          <div className='winner-card-frame single-winner-card-frame'>
+            <PlayCard id={card.id} grid={card.grid} called={called} winner={pattern} winnerEffect={winnerEffect} finalNumber={Array.from(called).at(-1)} />
+          </div>
+        </section>
+        {winnerCount > 1 && <p className='single-winner-count'>{winnerCount} winners received this payout.</p>}
+        <button type='button' onClick={continueToSelection} className='single-winner-action'>ቀጣይ ዙር</button>
       </div>
     </div>
   );
